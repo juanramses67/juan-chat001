@@ -1,21 +1,24 @@
 {
-  "name": "firechat-starter",
+  "name": "firechat-turn-api",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
   },
   "dependencies": {
-    "firebase": "^13.5.1"
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "firebase-admin": "^14.7.0"
   },
   "devDependencies": {
-    "typescript": "~7.1.2",
-    "vite": "^8.4.5"
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3"
   }
 }
